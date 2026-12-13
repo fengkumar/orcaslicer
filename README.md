@@ -123,3 +123,4 @@ Use the **Preview** tab and the G-code comparison features in the **Calibration*
 OrcaSlicer is an open-source project maintained by the OrcaSlicer community and is not affiliated with Bambu Lab, Prusa Research, or their respective trademarks. Bambu Studio and PrusaSlicer are acknowledged as upstream projects. Refer to the official OrcaSlicer repository for the current license and version details.
 
 <!-- m:411a37b9dd -->
+
